@@ -1,0 +1,66 @@
+.converter-container {
+  min-height: 100vh;
+  width: 100%;
+  background-image: url('/src/currency.jpg'); 
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+  padding-top: 50px;
+  color: white;
+  text-shadow: 1px 1px 3px black;
+  font-size: 1.4rem;
+}
+
+.converter-form {
+  background-color: rgba(0, 0, 0, 0.6);
+  padding: 30px 40px;
+  border-radius: 15px;
+  width: 40%;          
+  min-height: 30vh;
+  text-align: center;
+}
+
+input,
+select {
+  padding: 12px;
+  margin: 10px 0;
+  border-radius: 6px;
+  border: 1px solid #000;
+  font-size: 1.2rem; /* larger input text */
+  width: 80%;        /* align inputs nicely */
+}
+
+input[type="submit"] {
+  background-color: black;
+  color: white;
+  cursor: pointer;
+  transition: 0.3s;
+  font-size: 1.3rem; /* bigger button text */
+  font-weight: bold;
+}
+
+input[type="submit"]:hover {
+  background-color: #333;
+}
+
+h1 {
+  font-size: 2.5rem;  /* bigger heading */
+  font-weight: bold;
+  background-color: rgba(0,0,0,0.8);
+  padding: 20px 30px;
+  border-radius: 12px;
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+h2 {
+  font-size: 1.8rem;  /* bigger result text */
+  margin-top: 20px;
+  background-color: rgba(0,0,0,0.8);
+  padding: 10px 20px;
+  border-radius: 8px;
+}
